@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Korporacja XYZ – lider w branży" />
+  <title data-i18n="meta.title">Korporacja XYZ</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#home" class="navbar__logo" data-scroll="home">
+        <span class="navbar__logo-icon">XYZ</span>
+        <span class="navbar__logo-text" data-i18n="nav.brand">Korporacja XYZ</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li><a href="#home"        class="navbar__link active" data-scroll="home"        data-i18n="nav.home">Strona główna</a></li>
+          <li><a href="#about"       class="navbar__link"        data-scroll="about"       data-i18n="nav.about">O nas</a></li>
+          <li><a href="#investors"   class="navbar__link"        data-scroll="investors"   data-i18n="nav.investors">Dla inwestorów</a></li>
+          <li><a href="#contact"     class="navbar__link"        data-scroll="contact"     data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="pl" aria-pressed="true">PL</button>
+          <span class="lang-divider">|</span>
+          <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="navbar__hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME SECTION -->
+    <section class="section hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__eyebrow" data-i18n="home.eyebrow">Witaj w</p>
+        <h1 class="hero__title" data-i18n="home.title">Korporacja XYZ</h1>
+        <p class="hero__subtitle" data-i18n="home.subtitle">
+          Budujemy przyszłość z pasją, innowacją i odpowiedzialnością.
+        </p>
+        <div class="hero__cta">
+          <a href="#about" class="btn btn--primary" data-scroll="about" data-i18n="home.cta.primary">Dowiedz się więcej</a>
+          <a href="#contact" class="btn btn--outline" data-scroll="contact" data-i18n="home.cta.secondary">Skontaktuj się</a>
+        </div>
+      </div>
+      <div class="hero__scroll-hint">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <section class="stats-bar" aria-label="Key figures">
+      <div class="container stats-bar__grid">
+        <div class="stat-item">
+          <span class="stat-item__number">25+</span>
+          <span class="stat-item__label" data-i18n="stats.years">lat doświadczenia</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">150+</span>
+          <span class="stat-item__label" data-i18n="stats.clients">klientów na świecie</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">40+</span>
+          <span class="stat-item__label" data-i18n="stats.countries">krajów obecności</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__number">2 000+</span>
+          <span class="stat-item__label" data-i18n="stats.employees">pracowników</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="about.tag">O nas</span>
+          <h2 class="section-title" data-i18n="about.title">Kim jesteśmy</h2>
+          <p class="section-lead" data-i18n="about.lead">
+            Od ponad 25 lat tworzymy rozwiązania, które zmieniają branżę.
+          </p>
+        </div>
+        <div class="about__grid">
+          <div class="about__text">
+            <p data-i18n="about.p1">
+              Korporacja XYZ to międzynarodowa firma działająca w sektorze
+              technologicznym i finansowym. Nasze korzenie sięgają 1999 roku,
+              kiedy założyciele postanowili stworzyć firmę opartą na wartościach:
+              rzetelności, innowacji i zrównoważonym rozwoju.
+            </p>
+            <p data-i18n="about.p2">
+              Dziś jesteśmy obecni w ponad 40 krajach, zatrudniamy ponad 2 000
+              specjalistów i obsługujemy 150+ klientów na całym świecie. Naszą
+              misją jest tworzenie wartości dla klientów, akcjonariuszy i
+              społeczeństwa.
+            </p>
+            <ul class="about__values">
+              <li>
+                <span class="about__values-icon">&#10003;</span>
+                <span data-i18n="about.value1">Rzetelność i transparentność</span>
+              </li>
+              <li>
+                <span class="about__values-icon">&#10003;</span>
+                <span data-i18n="about.value2">Innowacja i technologia</span>
+              </li>
+              <li>
+                <span class="about__values-icon">&#10003;</span>
+                <span data-i18n="about.value3">Zrównoważony rozwój (ESG)</span>
+              </li>
+            </ul>
+          </div>
+          <div class="about__visual">
+            <div class="about__card">
+              <div class="about__card-icon">&#127758;</div>
+              <h3 data-i18n="about.card1.title">Globalna obecność</h3>
+              <p data-i18n="about.card1.text">Biura w Europie, Ameryce Północnej, Azji i Afryce.</p>
+            </div>
+            <div class="about__card">
+              <div class="about__card-icon">&#128161;</div>
+              <h3 data-i18n="about.card2.title">Centrum innowacji</h3>
+              <p data-i18n="about.card2.text">Własny dział R&D z ponad 200 inżynierami i patentami.</p>
+            </div>
+            <div class="about__card">
+              <div class="about__card-icon">&#127942;</div>
+              <h3 data-i18n="about.card3.title">Nagrody branżowe</h3>
+              <p data-i18n="about.card3.text">Wielokrotni laureaci nagród Forbes i Fortune 500.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVESTORS SECTION -->
+    <section class="section investors" id="investors">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="investors.tag">Dla inwestorów</span>
+          <h2 class="section-title" data-i18n="investors.title">Informacje dla inwestorów</h2>
+          <p class="section-lead" data-i18n="investors.lead">
+            Transparentność i długoterminowe tworzenie wartości to filary naszej polityki inwestorskiej.
+          </p>
+        </div>
+        <div class="investors__grid">
+          <div class="investors__kpi-card">
+            <span class="investors__kpi-label" data-i18n="investors.kpi.revenue">Przychody (2025)</span>
+            <span class="investors__kpi-value">€ 1,4 mld</span>
+            <span class="investors__kpi-delta positive">&#9650; 12% YoY</span>
+          </div>
+          <div class="investors__kpi-card">
+            <span class="investors__kpi-label" data-i18n="investors.kpi.ebitda">EBITDA (2025)</span>
+            <span class="investors__kpi-value">€ 340 mln</span>
+            <span class="investors__kpi-delta positive">&#9650; 9% YoY</span>
+          </div>
+          <div class="investors__kpi-card">
+            <span class="investors__kpi-label" data-i18n="investors.kpi.dividend">Dywidenda na akcję</span>
+            <span class="investors__kpi-value">€ 2,80</span>
+            <span class="investors__kpi-delta positive">&#9650; 5% YoY</span>
+          </div>
+          <div class="investors__kpi-card">
+            <span class="investors__kpi-label" data-i18n="investors.kpi.rating">Rating kredytowy</span>
+            <span class="investors__kpi-value">A+</span>
+            <span class="investors__kpi-delta neutral">S&amp;P / Moody's</span>
+          </div>
+        </div>
+
+        <div class="investors__docs">
+          <h3 class="investors__docs-title" data-i18n="investors.docs.title">Dokumenty i raporty</h3>
+          <div class="investors__docs-grid">
+            <a href="#" class="doc-card" aria-label="Raport roczny 2025">
+              <span class="doc-card__icon">&#128196;</span>
+              <div>
+                <span class="doc-card__title" data-i18n="investors.doc1.title">Raport roczny 2025</span>
+                <span class="doc-card__meta">PDF · 4,2 MB</span>
+              </div>
+              <span class="doc-card__arrow">&#8594;</span>
+            </a>
+            <a href="#" class="doc-card" aria-label="Wyniki Q1 2026">
+              <span class="doc-card__icon">&#128202;</span>
+              <div>
+                <span class="doc-card__title" data-i18n="investors.doc2.title">Wyniki Q1 2026</span>
+                <span class="doc-card__meta">PDF · 1,8 MB</span>
+              </div>
+              <span class="doc-card__arrow">&#8594;</span>
+            </a>
+            <a href="#" class="doc-card" aria-label="Polityka dywidendowa">
+              <span class="doc-card__icon">&#128176;</span>
+              <div>
+                <span class="doc-card__title" data-i18n="investors.doc3.title">Polityka dywidendowa</span>
+                <span class="doc-card__meta">PDF · 0,9 MB</span>
+              </div>
+              <span class="doc-card__arrow">&#8594;</span>
+            </a>
+            <a href="#" class="doc-card" aria-label="Raport ESG 2025">
+              <span class="doc-card__icon">&#127807;</span>
+              <div>
+                <span class="doc-card__title" data-i18n="investors.doc4.title">Raport ESG 2025</span>
+                <span class="doc-card__meta">PDF · 3,1 MB</span>
+              </div>
+              <span class="doc-card__arrow">&#8594;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="contact.tag">Kontakt</span>
+          <h2 class="section-title" data-i18n="contact.title">Skontaktuj się z nami</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Jesteśmy do Twojej dyspozycji. Napisz lub zadzwoń.
+          </p>
+        </div>
+        <div class="contact__layout">
+          <!-- Contact Form -->
+          <div class="contact__form-wrap">
+            <form class="contact__form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="name" data-i18n="contact.form.name">Imię i nazwisko</label>
+                <input class="form-input" type="text" id="name" name="name" autocomplete="name"
+                  data-i18n-placeholder="contact.form.name_ph" placeholder="Jan Kowalski" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email" data-i18n="contact.form.email">Adres e-mail</label>
+                <input class="form-input" type="email" id="email" name="email" autocomplete="email"
+                  data-i18n-placeholder="contact.form.email_ph" placeholder="jan@firma.pl" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="subject" data-i18n="contact.form.subject">Temat</label>
+                <select class="form-input" id="subject" name="subject" required>
+                  <option value="" data-i18n="contact.form.subject_ph">Wybierz temat...</option>
+                  <option value="general"    data-i18n="contact.form.opt_general">Zapytanie ogólne</option>
+                  <option value="investors"  data-i18n="contact.form.opt_investors">Relacje inwestorskie</option>
+                  <option value="press"      data-i18n="contact.form.opt_press">Media i PR</option>
+                  <option value="careers"    data-i18n="contact.form.opt_careers">Kariera</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="message" data-i18n="contact.form.message">Wiadomość</label>
+                <textarea class="form-input form-textarea" id="message" name="message" rows="5"
+                  data-i18n-placeholder="contact.form.message_ph"
+                  placeholder="Treść wiadomości..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" data-i18n="contact.form.submit">
+                Wyślij wiadomość
+              </button>
+              <p class="form-success" id="formSuccess" hidden data-i18n="contact.form.success">
+                Dziękujemy! Odezwiemy się wkrótce.
+              </p>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <aside class="contact__info">
+            <div class="contact__info-card">
+              <span class="contact__info-icon">&#127968;</span>
+              <div>
+                <strong data-i18n="contact.info.hq">Siedziba główna</strong>
+                <p>ul. Innowacji 12<br />00-001 Warszawa, Polska</p>
+              </div>
+            </div>
+            <div class="contact__info-card">
+              <span class="contact__info-icon">&#128222;</span>
+              <div>
+                <strong data-i18n="contact.info.phone">Telefon</strong>
+                <p><a href="tel:+48221234567">+48 22 123 45 67</a></p>
+              </div>
+            </div>
+            <div class="contact__info-card">
+              <span class="contact__info-icon">&#128140;</span>
+              <div>
+                <strong data-i18n="contact.info.email">E-mail</strong>
+                <p><a href="mailto:info@xyz.com">info@xyz.com</a></p>
+              </div>
+            </div>
+            <div class="contact__info-card">
+              <span class="contact__info-icon">&#128336;</span>
+              <div>
+                <strong data-i18n="contact.info.hours">Godziny pracy</strong>
+                <p data-i18n="contact.info.hours_val">Pon–Pt: 8:00–18:00 CET</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="navbar__logo-icon">XYZ</span>
+        <p class="footer__tagline" data-i18n="footer.tagline">Budujemy przyszłość razem.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#home"      data-scroll="home"      data-i18n="nav.home">Strona główna</a>
+        <a href="#about"     data-scroll="about"     data-i18n="nav.about">O nas</a>
+        <a href="#investors" data-scroll="investors" data-i18n="nav.investors">Dla inwestorów</a>
+        <a href="#contact"   data-scroll="contact"   data-i18n="nav.contact">Kontakt</a>
+      </nav>
+      <p class="footer__copy">
+        &copy; <span id="currentYear"></span> Korporacja XYZ.
+        <span data-i18n="footer.rights">Wszelkie prawa zastrzeżone.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
